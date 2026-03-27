@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет — virus.net</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>virus.net</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="registration.html">Регистрация</a></li>
+                    <li><a href="subscriptions.html">Подписки</a></li>
+                    <li><a href="launcher.html">Лаунчер</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <h2>Личный кабинет пользователя</h2>
+            <div class="dashboard-content">
+                <div class="user-info">
+                    <h3>Добро пожаловать, пользователь!</h3>
+                    <p>Статус подписки: <span class="premium">Премиум</span></p>
+                    <p>Срок действия: до 15.12.2026</p>
+                </div>
+                <div class="quick-actions">
+                    <h3
+                                        <h3>Быстрые действия</h3>
+                    <div class="actions-grid">
+                        <button class="action-btn" onclick="startScan()">Запустить сканирование</button>
+                        <button class="action-btn" onclick="updateDatabases()">Обновить базы</button>
+                        <button class="action-btn" onclick="manageSubscription()">Управление подпиской</button>
+                        <button class="action-btn" onclick="viewLogs()">Журнал событий</button>
+                    </div>
+                </div>
+                <div class="security-status">
+                    <h3>Статус защиты</h3>
+                    <div class="status-indicator active">Активна</div>
+                    <p>Последнее сканирование: 2 часа назад</p>
+                    <p>Угрозы не обнаружены</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 virus.net. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Дополнительные функции для личного кабинета
+        function startScan() {
+            alert('Запуск полного сканирования системы...');
+            // Здесь может быть логика запуска сканирования
+        }
+
+        function updateDatabases() {
+            alert('Обновление вирусных баз...');
+            // Логика обновления баз данных
+        }
+
+        function manageSubscription() {
+            window.location.href = 'subscriptions.html';
+        }
+
+        function viewLogs() {
+            alert('Открытие журнала событий...');
+            // Логика отображения журнала
+        }
+    </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет — virus.net</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>virus.net</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="registration.html">Регистрация</a></li>
+                    <li><a href="subscriptions.html">Подписки</a></li>
+                    <li><a href="launcher.html">Лаунчер</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <h2>Личный кабинет пользователя</h2>
+            <div class="dashboard-content">
+                <!-- Информация о пользователе -->
+                <div class="user-card">
+                    <div class="user-avatar">
+                        <span class="initials">ИП</span>
+                    </div>
+                    <div class="user-details">
+                        <h3 id="user-name">Иван Петров</h3>
+                        <p>Email: <span id="user-email">ivan.petrov@example.com</span></p>
+                        <p>Статус подписки: <span class="subscription-status" id="subscription">Премиум</span></p>
+                        <p>Срок действия: до <span id="expiry-date">15.12.2026</span></p>
+                    </div>
+                </div>
+
+                <!-- Быстрые действия -->
+                <div class="quick-actions">
+                    <h3>Быстрые действия</h3>
+                    <div

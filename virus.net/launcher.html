@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаунчер — virus.net</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>virus.net</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="registration.html">Регистрация</a></li>
+                    <li><a href="subscriptions.html">Подписки</a></li>
+                    <li><a href="dashboard.html">Личный кабинет</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <h2>Лаунчер virus.net</h2>
+            <div class="launcher-content">
+                <div class="quick-scan">
+                    <h3>Быстрое сканирование</h3>
+                    <button class="btn" onclick="quickScan()">Начать</button>
+                    <p>Проверяет критически важные области системы за 2–3 минуты</p>
+                </div>
+                <div class="full-scan">
+                    <h3>Полное сканирование</h3>
+                    <button class="btn" onclick="fullScan()">Начать</button>
+                    <p>Полная проверка всех файлов и папок на устройстве</p>
+                </div>
+                <div class="custom-scan">
+                    <h3>Выборочное сканирование</h3>
+                    <input type="file" id="scan-folder" webkitdirectory directory multiple style="display: none;">
+                    <button class="btn" onclick="document.getElementById('scan-folder').click()">Выбрать папку</button>
+                    <p>Проверка только выбранных вами папок и файлов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 virus.net. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        function quickScan() {
+            alert('Запуск быстрого сканирования...');
+        }
+
+        function fullScan() {
+            alert('Запуск полного сканирования...');
+        }
+
+        document.getElementById('scan-folder').addEventListener('change', function(e) {
+            if (e.target.files.length > 0) {
+                alert(`Выбрано для сканирования: ${e.target.files.length} папок`);
+            }
+        });
+    </script>
+</body>
+</html>
